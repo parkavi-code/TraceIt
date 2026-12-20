@@ -10,7 +10,7 @@ import { ReportProvider } from "./context/ReportContext";
 function App() {
   return (
     <ReportProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/TraceIt">
         <Navbar />
 
         <Routes>
